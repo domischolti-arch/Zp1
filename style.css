@@ -1,0 +1,92 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+
+header{
+  background:linear-gradient(135deg,#0047ff,#0037c9);
+  padding: 50px 20px;
+  text-align:center;
+  color:white;
+}
+ 
+ 
+ 
+ header h1{                                                            /* h1 ist die Überschrift im Header */
+  font-size:60px;
+  margin-bottom:0px;
+ }
+
+
+
+
+main{                                                                  /* main ist der Hauptbereich der Seite, in dem die Karten angezeigt werden */
+  padding:50px 20px;
+  text-align:center;
+}
+
+ h2{                                                                   /* h2 ist die Überschrift der Seite */                                                            
+  font-size: 35px;
+  margin-bottom:50px;
+}
+
+.card-container {                                                     /* card-container ist der Container, der die Karten enthält */
+  display:flex;
+  flex-direction:row;
+  flex-wrap: nowrap;
+  justify-content: center;                                            /* justify-content: center; zentriert die Karten horizontal */
+  gap:40px;
+ width:max-content;
+  margin: 50px auto;
+  
+}
+
+.card{                                                               /* card ist die Box, die die Informationen enthält */
+  width:320px;
+  background:white;
+  border-radius:25px;
+  padding:40px 25px;
+  text-decoration:none;
+  color:#111827;
+  box-shadow:0 5px 20px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{                                                        /* card:hover ist die Hover-Animation der Karte */
+  transform:translateY(-8px);
+}
+
+.icon{                                                              /* icon ist das Symbol in der Karte */
+  font-size:70px;
+  margin-bottom:20px;
+}
+
+.card h3{                                                           /* h3 ist die Überschrift in der Karte */
+  font-size:45px;
+  margin-bottom:20px;
+}
+
+.card p{                                                            /* p ist der Text in der Karte */
+  font-size:24px;
+  line-height:1.5;
+  margin-bottom:30px;
+}
+
+.card button{                                                       /* button ist der Button in der Karte */
+  padding:15px 30px;
+  border:2px solid #4f7cff;
+  background:white;
+  color:#2563eb;
+  border-radius:15px;
+  cursor:pointer;
+  font-size:20px;
+  transition:0.3s;
+}
+
+.card button:hover{
+  background:#2563eb;
+  color:white;
+}
